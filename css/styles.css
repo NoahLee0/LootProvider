@@ -1,0 +1,42 @@
+html {
+    background-color: beige;
+}
+
+h1 {
+    color:rgb(50, 51, 66);
+    font-family: Brush Script MT;
+    
+}
+
+input {
+    background-color: rgb(243, 242, 230);
+    font-family: Verdana;
+    border-radius: 10px;
+}
+
+button {
+    border-radius: 10px;
+    font-family: Courier New;
+}
+
+h2 {
+    font-family: Brush Script MT;
+}
+
+#output {
+    font-family: Brush Script MT;
+    font-weight: 100;
+    font-size: 50px;
+}
+
+#valid {
+    color:rgb(255, 0, 0);
+    font-family: Georgia;
+}
+
+#total {
+    font-family: Brush Script MT;
+    font-weight: 100;
+    font-size: 20px;
+
+}
